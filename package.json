@@ -1,0 +1,17 @@
+{
+  "name": "ather-pi-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ather time-capsule MVP with Pi Network sandbox integration",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
